@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#000000"
+    android:padding="15dp"
+    tools:context=".SigninActivity"
+    android:gravity="center"
+
+    >
+
+     <androidx.cardview.widget.CardView
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         app:cardCornerRadius="12dp"
+         app:cardElevation="10dp"
+         android:padding="10dp"
+
+         >
+         <LinearLayout
+             android:layout_width="match_parent"
+             android:layout_height="wrap_content"
+             android:orientation="vertical"
+             android:padding="10dp"
+
+
+             >
+
+             <TextView
+                 android:layout_width="match_parent"
+                 android:layout_height="wrap_content"
+                 android:text="Signin Activity"
+                 android:textSize="40sp"
+                 android:textColor="#05FA0F"
+                 android:textAlignment="center"
+                 android:fontFamily="monospace"
+                 android:textStyle="bold"
+                 android:background="#F200FF"
+                 />
+<!--             email goes here -->
+             <EditText
+                 android:layout_width="match_parent"
+                 android:layout_height="wrap_content"
+                 android:hint="✉️   Enter Email"
+                 android:textAlignment="center"
+                 android:id="@+id/email"
+                 android:layout_marginTop="10dp"
+                 android:textColorHint="#000000"
+                 android:textColor="#000000"
+                 android:background="@drawable/shape"
+
+
+                 />
+<!--             password goes here -->
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="🔑   Enter password"
+                android:textAlignment="center"
+                android:id="@+id/password"
+                android:inputType="textPassword"
+                android:layout_marginTop="10dp"
+                android:textColorHint="#000000"
+                android:textColor="#000000"
+                android:background="@drawable/shape"
+
+                />
+
+<!--             button goes here -->
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Signin"
+                android:id="@+id/signin"
+                android:background="@drawable/editshape"
+                android:textColor="#05FA0F"
+                android:textSize="20sp"
+                android:fontFamily="monospace"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                />
+             <TextView
+                 android:layout_width="match_parent"
+                 android:layout_height="wrap_content"
+                 android:text="Don't have an account? Sign Up"
+                 android:id="@+id/gotosignup"
+                 android:textAlignment="center"
+                 android:textColor="#000000"
+                 android:textStyle="normal"
+                 android:clickable="true"
+                 android:layout_marginTop="10dp"
+                 />
+
+
+
+         </LinearLayout>
+     </androidx.cardview.widget.CardView>
+
+</LinearLayout>
